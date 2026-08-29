@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Basis/">
+    <Project Path="B18.1_FileBasis/B18_1_FileBasis.csproj" />
+    <Project Path="B18.2_BestandBestaat/B18_2_BestandBestaat.csproj" />
+    <Project Path="B18.3_StreamReaderUsing/B18_3_StreamReaderUsing.csproj" />
+  </Folder>
+  <Folder Name="/Essential/">
+    <Project Path="E18.1_DagboekApp/E18_1_DagboekApp.csproj" />
+    <Project Path="E18.2_FileExplorer/E18_2_FileExplorer.csproj" />
+  </Folder>
+  <Folder Name="/Pro/">
+    <Project Path="P18.1_CSVParser/P18_1_CSVParser.csproj" />
+    <Project Path="P18.2_BinaireGameSave/P18_2_BinaireGameSave.csproj" />
+  </Folder>
+</Solution>
